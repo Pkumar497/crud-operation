@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Colors - Light Mode */
+  --color-background-primary: #ffffff;
+  --color-background-secondary: #f8f9fa;
+  --color-background-success: #d4edda;
+  --color-background-danger: #f8d7da;
+  --color-background-info: #e3f2fd;
+  
+  --color-text-primary: #212529;
+  --color-text-secondary: #6c757d;
+  --color-text-tertiary: #adb5bd;
+  --color-text-success: #155724;
+  --color-text-danger: #721c24;
+  --color-text-info: #0c5460;
+  
+  --color-border-secondary: #dee2e6;
+  --color-border-tertiary: #e9ecef;
+  --color-border-success: #c3e6cb;
+  --color-border-danger: #f5c6cb;
+  --color-border-info: #bee5eb;
+  
+  /* Border Radius */
+  --border-radius-md: 8px;
+  --border-radius-lg: 12px;
+  
+  /* Font */
+  --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+}
